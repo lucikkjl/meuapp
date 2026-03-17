@@ -1,17 +1,32 @@
-# meuapp
+# Cartão de Visita Digital Veterinário
 
-A new Flutter project.
+## Sobre o Projeto
 
-## Getting Started
+Este projeto é um aplicativo desenvolvido em Flutter, com Dart, que funciona como um cartão de visita digital interativo. Atualmente, o aplicativo está configurado para exibir o perfil profissional ficticio da Dra. Luciana Rodrigues de Lara.
 
-This project is a starting point for a Flutter application.
+A interface principal apresenta um layout centralizado contendo:
+* Foto de perfil em formato circular.
+* Nome da profissional em destaque.
+* Título da profissão e ícone representativo da área veterinária.
+* Informações de contato direto, incluindo e-mail e telefone.
 
-A few resources to get you started if this is your first Flutter project:
+O objetivo do aplicativo é servir como uma apresentação profissional.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Pré-requisitos
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Antes de iniciar, certifique-se de que você possui as seguintes ferramentas instaladas no seu ambiente de desenvolvimento:
+
+* [Flutter SDK](https://docs.flutter.dev/get-started/install) 
+* [Dart SDK](https://dart.dev/get-dart) 
+* Uma IDE com os plugins do Flutter e Dart instalados.
+* Um emulador configurado ou um dispositivo físico conectado e com modo de depuração USB ativado.
+
+## Como executar o projeto
+
+Para rodar este aplicativo na sua máquina local, siga os passos abaixo:
+
+1. Abra o terminal de sua preferência.
+2. Navegue até o diretório raiz onde o projeto foi clonado ou descompactado:
+   ```bash
+   cd caminho/para/o/diretorio/meuapp
+3. Por fim, inicie o aplicativo com o comando flutter run.  
