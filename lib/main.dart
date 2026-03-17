@@ -13,23 +13,23 @@ class MyApp extends StatelessWidget {
       title: 'Meu Primeiro App',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color.fromARGB(255, 40, 95, 35),
+          seedColor: const Color.fromARGB(255, 255, 232, 201),
         ),
       ),
       home: Scaffold(
         body: Center(
           child: Container(
             alignment: Alignment.center,
-            width: 460,
-            height: 450,
+            width: 550,
+            height: 400,
             padding: EdgeInsets.all(20), // Valores muito mais reais
             margin: EdgeInsets.all(16),
             decoration: BoxDecoration(
-              color: Color (0xFFA75F2C),
+              color: Color.fromARGB(255, 209, 160, 125),
               borderRadius: BorderRadius.circular(20),
               boxShadow: [
                 BoxShadow(
-                  color: Color.fromARGB(255, 30, 36, 37),
+                  color: Color.fromARGB(255, 182, 182, 182),
                   blurRadius: 15,
                   spreadRadius: 2,
                   offset: Offset(0, 8), 
@@ -40,9 +40,13 @@ class MyApp extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               textDirection: TextDirection.rtl,
               children: [
-                Image(
-                  image: NetworkImage(
-                    'https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/05/gato-laranja-e1748043537291.jpg?w=419&h=283&crop=0',
+                Padding(
+                  padding: EdgeInsets.only(bottom: 20),
+                  child: CircleAvatar(
+                    radius: 75,
+                    backgroundImage: NetworkImage(
+                      'https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq9tcyomyIpJ6UBuoqN5as5FTtsm2JkcyOvkgeizs-4LNEGQEu',
+                    ),
                   ),
                 ),
                 Text(
@@ -51,20 +55,21 @@ class MyApp extends StatelessWidget {
                     fontWeight: FontWeight.bold,
                     fontFamily: "Arial",
                     wordSpacing: 10,
-                    fontSize: 32,
+                    fontSize: 28,
+                    color: Color.fromARGB(255, 255, 247, 239),
                   ),
                 ),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.pets, color: Color.fromARGB(255, 182, 11, 105)),
+                    Icon(Icons.pets, color: Color.fromARGB(255, 255, 255, 255)),
                     Text(
                       "Médica Veterinária",
                       style: TextStyle(
-                        color: Color.fromARGB(255, 182, 11, 105),
+                        color: Color.fromARGB(255, 255, 255, 255),
                         fontStyle: FontStyle.italic,
-                        fontSize: 19,
-                        letterSpacing: 5,
+                        fontSize: 21,
+                        letterSpacing: 2,
                       ),
                     ),
                   ],
@@ -72,15 +77,15 @@ class MyApp extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.email, color: Color.fromARGB(255, 182, 11, 105)),
-                    Text("Email: luciana.rodrigues@example.com"),
+                    Icon(Icons.email, color: Color.fromARGB(255, 255, 255, 255)),
+                    Text("Email: luciana.rodrigues@example.com", style: TextStyle(color: Color.fromARGB(255, 255, 255, 255))),
                   ],
                 ),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.phone, color: Color.fromARGB(255, 182, 11, 105)),
-                    Text("Telefone: (11) 98765-4321"),
+                    Icon(Icons.phone, color: Color.fromARGB(255, 255, 255, 255)),
+                    Text("Telefone: (11) 98765-4321", style: TextStyle(color: Color.fromARGB(255, 255, 255, 255))),
                   ],
                 ),
               ],
